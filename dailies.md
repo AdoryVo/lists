@@ -120,6 +120,7 @@ Add an [issue on GitHub](https://github.com/AdoryVo/lists/issues) or email busin
 - 🆕 [Guess the News](https://guessthenews.com) - Guess the missing word in today's real news headline
 - 🆕 [Jaardle](https://jaardle.com/) - Guess the year a historical event happened. One puzzle a day, the same for everyone, with optional clues to narrow it down. Available in 🇳🇱 Dutch, 🇬🇧 English, 🇩🇪 German, 🇪🇸 Spanish and 🇧🇷 Portuguese.
 - 🆕 [NORMIE](https://play-normie.com) - Answer three daily questions and guess how the crowd voted to see if you're normal
+- 🆕 [Piclink](https://piclink.fun) - Name the link between photos that appear one at a time, across 5 quizzes a day; solve with fewer photos to score higher
 - 🆕 [pictetra](https://pictetra.com) -  you have just 10 seconds and four multiple-choice options to guess what each one shows
 - [Thrice](https://thrice.geekswhodrink.com) - Solve five quiz questions from different categories with three or less hints
 - [Trivia Daily Dose](www.sporcle.com#daily-dose-section) by Sporcle (♾️) - A variety of Sporcle quizzes in random topics
