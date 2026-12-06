@@ -1,7 +1,15 @@
-# Web-based games like Wordle, daily crosswords, etc.
+---
+layout: default
+title: Daily Puzzle Games and Games Like Wordle
+description: A curated list of daily word, trivia, geography, sports, movie, music, and logic puzzle games.
+---
+
+# Daily puzzle games and games like Wordle
 
 Add an [issue on GitHub](https://github.com/AdoryVo/lists/issues) or email business@adoryvo.com to suggest an addition! Generally, if you're suggesting a website that contains several simple games, I will only list the top-level site, not each individual game. 
 😊 Many thanks to all the creators who have submitted their amazing sites recently in this past year (as of July 2026)!
+
+[← Back to all lists](index.html)
 
 ### 🔑 Key (indicating included functionality)
 - 🤝 = Multiplayer
@@ -122,7 +130,7 @@ Add an [issue on GitHub](https://github.com/AdoryVo/lists/issues) or email busin
 - 🆕 [NORMIE](https://play-normie.com) - Answer three daily questions and guess how the crowd voted to see if you're normal
 - 🆕 [pictetra](https://pictetra.com) -  you have just 10 seconds and four multiple-choice options to guess what each one shows
 - [Thrice](https://thrice.geekswhodrink.com) - Solve five quiz questions from different categories with three or less hints
-- [Trivia Daily Dose](www.sporcle.com#daily-dose-section) by Sporcle (♾️) - A variety of Sporcle quizzes in random topics
+- [Trivia Daily Dose](https://www.sporcle.com/games/tags/dailydose#daily-dose-section) by Sporcle (♾️) - A variety of Sporcle quizzes in random topics
 	- [Archive of previous daily quizzes](https://www.sporcle.com/games/tags/dailydose)
 - [Wikipedia Speedrun](https://wikispeedruns.com) (♾️) - Get from a starting article to an end article just through Wikipedia links
 	- (🤝) Playable in a private lobby if you create an account
@@ -131,7 +139,7 @@ Add an [issue on GitHub](https://github.com/AdoryVo/lists/issues) or email busin
 - [8mal5](https://www.8mal5.de) - Wordle auf Deutsch: German Wordle with some extras like umlauts and longer words, daily and unlimited mode
 - [Absurdle](https://qntm.org/files/absurdle/absurdle.html) (🔀) - Wordle, but the word changes after each guess (except for the letters you've determined)
 - [Betweenle](https://betweenle.com) - Guess the word by guessing what dictionary words are near it
-- 🆕 [Cobble](wilf.live/cobble) - Submit two words that use up all of the day's letters, trying to minimize the length of your words.
+- 🆕 [Cobble](https://wilf.live/cobble) - Submit two words that use up all of the day's letters, trying to minimize the length of your words.
 - [Connections](https://www.nytimes.com/games/connections) - Guess how a variety of words group into four different categories
 - [Down for a Cross](https://downforacross.com) (🤝,♾️) - Daily crosswords from various sites playable for free
 - 🆕 [Gazettle](https://gazettle.app) (🗂️) - Three daily word puzzles in one vintage newspaper: guess by letters (Classic), by meaning (Semantic), or build a word chain (Bridge). Free, no account.

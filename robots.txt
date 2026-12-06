@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adoryvo.github.io/lists/sitemap.xml

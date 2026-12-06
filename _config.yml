@@ -1,10 +1,14 @@
 # SEO Values
-title: lists
-tagline: 🥙 Lists about stuff
-description: 🥙 Lists about stuff
-url: https://adoryvo.github.io/lists
-twitter: https://twitter.com/adoryvo
-logo: https://adoryvo.github.io/lists/stuffed-flatbread.png
+title: 🥙 lists
+tagline: Curated lists of games, useful resources, and more
+description: A curated collection of daily puzzle games, trivia, word games, and useful resources.
+url: https://adoryvo.github.io
+baseurl: /lists
+lang: en-US
+author: Adory Vo
+twitter:
+  username: adoryvo
+logo: /stuffed-flatbread.png
 
 # Google Analytics ID
 google_analytics: G-LELY1VTS1V
@@ -14,6 +18,12 @@ github:
   owner_name: Adory Vo
   owner_url: https://github.com/AdoryVo
   repository_url: https://github.com/AdoryVo/lists
+
+social:
+  name: Adory Vo
+  links:
+    - https://github.com/AdoryVo
+    - https://twitter.com/adoryvo
 
 show_downloads: true
 show_header: false

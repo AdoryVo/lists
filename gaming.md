@@ -1,4 +1,12 @@
-# Core sites and resources for games
+---
+layout: default
+title: Gaming Resources and Useful Game Sites
+description: A curated collection of gaming statistics, esports resources, game information, and tools for players.
+---
+
+# Gaming resources and useful game sites
+
+Core sites and resources for players, esports fans, and anyone looking for useful game information.
 
 ### 🔑 Key (indicating included functionality)
 - 👤 Account required
@@ -14,4 +22,6 @@
 - [Probuild Stats](https://probuildstats.com) (🏗️) - See builds from pro players' solo queue games
 - [Universe of League of Legends](https://leagueoflegends.fandom.com/wiki/List_of_champions) - Read official lore and content
 - [U.GG](https://u.gg/) (🏗️) - View stats, builds, accounts, and game information
+
+[← Back to all lists](index.html)
 
