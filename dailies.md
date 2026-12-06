@@ -9,7 +9,7 @@ description: A curated list of daily word, trivia, geography, sports, movie, mus
 Add an [issue on GitHub](https://github.com/AdoryVo/lists/issues) or email business@adoryvo.com to suggest an addition! Generally, if you're suggesting a website that contains several simple games, I will only list the top-level site, not each individual game. 
 😊 Many thanks to all the creators who have submitted their amazing sites recently in this past year (as of July 2026)!
 
-[← Back to all lists](index.html)
+[← Back to all lists](./)
 
 ### 🔑 Key (indicating included functionality)
 - 🤝 = Multiplayer

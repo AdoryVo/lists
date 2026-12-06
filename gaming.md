@@ -23,5 +23,5 @@ Core sites and resources for players, esports fans, and anyone looking for usefu
 - [Universe of League of Legends](https://leagueoflegends.fandom.com/wiki/List_of_champions) - Read official lore and content
 - [U.GG](https://u.gg/) (🏗️) - View stats, builds, accounts, and game information
 
-[← Back to all lists](index.html)
+[← Back to all lists](./)
 
