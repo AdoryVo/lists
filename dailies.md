@@ -129,6 +129,7 @@ Add an [issue on GitHub](https://github.com/AdoryVo/lists/issues) or email busin
 - 🆕 [Jaardle](https://jaardle.com/) - Guess the year a historical event happened. One puzzle a day, the same for everyone, with optional clues to narrow it down. Available in 🇳🇱 Dutch, 🇬🇧 English, 🇩🇪 German, 🇪🇸 Spanish and 🇧🇷 Portuguese.
 - 🆕 [NORMIE](https://play-normie.com) - Answer three daily questions and guess how the crowd voted to see if you're normal
 - 🆕 [pictetra](https://pictetra.com) -  you have just 10 seconds and four multiple-choice options to guess what each one shows
+- [PlayHerdict](https://playherdict.com/) (♾️) - Daily 7-question crowd-consensus sheep slider game with free 608-prompt Unlimited mode, 4 free themed packs, 60-day playable archive, and zero-login 1v1 challenge links
 - [Thrice](https://thrice.geekswhodrink.com) - Solve five quiz questions from different categories with three or less hints
 - [Trivia Daily Dose](https://www.sporcle.com/games/tags/dailydose#daily-dose-section) by Sporcle (♾️) - A variety of Sporcle quizzes in random topics
 	- [Archive of previous daily quizzes](https://www.sporcle.com/games/tags/dailydose)
