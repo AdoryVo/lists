@@ -127,6 +127,7 @@ Add an [issue on GitHub](https://github.com/AdoryVo/lists/issues) or email busin
 - [Estimania](https://estimania.app) (⭐) - Make your best estimates for five daily trivia questions!
 - 🆕 [Guess the News](https://guessthenews.com) - Guess the missing word in today's real news headline
 - 🆕 [Jaardle](https://jaardle.com/) - Guess the year a historical event happened. One puzzle a day, the same for everyone, with optional clues to narrow it down. Available in 🇳🇱 Dutch, 🇬🇧 English, 🇩🇪 German, 🇪🇸 Spanish and 🇧🇷 Portuguese.
+- [Medical Krillion](https://medicalkrillion.net/) (♾️) - Daily and unlimited rare-answer medical trivia across 13 clinical and exam tracks; rarer correct terms score higher depth points, with a 200-day archive and 1v1 challenge links
 - 🆕 [NORMIE](https://play-normie.com) - Answer three daily questions and guess how the crowd voted to see if you're normal
 - 🆕 [pictetra](https://pictetra.com) -  you have just 10 seconds and four multiple-choice options to guess what each one shows
 - [Thrice](https://thrice.geekswhodrink.com) - Solve five quiz questions from different categories with three or less hints
