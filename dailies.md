@@ -132,6 +132,7 @@ Add an [issue on GitHub](https://github.com/AdoryVo/lists/issues) or email busin
 - [Thrice](https://thrice.geekswhodrink.com) - Solve five quiz questions from different categories with three or less hints
 - [Trivia Daily Dose](https://www.sporcle.com/games/tags/dailydose#daily-dose-section) by Sporcle (♾️) - A variety of Sporcle quizzes in random topics
 	- [Archive of previous daily quizzes](https://www.sporcle.com/games/tags/dailydose)
+- 🆕 [Unkrillion](https://krillionreverse.com/) (♾️) (🗂️) - Reverse trivia daily game: you get the answer first and have 60 seconds to write the rarest fitting prompt to rise from -7,000m to the surface. Includes a 70-day archive, unlimited category packs, and zero-login 1v1 challenge links.
 - [Wikipedia Speedrun](https://wikispeedruns.com) (♾️) - Get from a starting article to an end article just through Wikipedia links
 	- (🤝) Playable in a private lobby if you create an account
 
