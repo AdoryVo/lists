@@ -33,6 +33,7 @@ Add an [issue on GitHub](https://github.com/AdoryVo/lists/issues) or email busin
 - [Kinda Hard Golf](https://kindahardgolf.com) - Play daily solo golf levels
 - [LoLdle](https://loldle.net) - Guess League of Legends champions based on a variety of criteria
 - [Lostgamer](https://lostgamer.io) (🔀) - Guess your location in video game maps from a first-person street view (like Geoguessr)
+- [Minellions](https://minellions.com) (♾️) - Daily Minecraft 1.21.4 reverse-trivia digging game where rarer valid answers dig deeper toward bedrock, with Unlimited mode, 180-day archive, and 1v1 challenge links
 - 🆕 [Mini Golf Club](https://minigolfclub.io/daily) - A 3D daily golf game with hundreds of challenging levels.
 - 🆕 [NintenDoku](https://www.n-puzzle.com/en/nintendoku) (♾️) - Fill a 3x3 grid where each cell needs a Nintendo game matching both its row and column category
 - 🆕 [OverwatchDLE](https://overwatchdle.day) - A free daily puzzle game for Overwatch fans. Two modes: guess the day's hero from attribute clues, or identify the map from a close-up image that zooms out with each wrong guess. A new puzzle every day, playable in multiple languages, no account needed.
