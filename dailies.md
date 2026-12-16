@@ -170,6 +170,7 @@ Add an [issue on GitHub](https://github.com/AdoryVo/lists/issues) or email busin
 ## 🌍 World
 - [Capitalle](https://www.capitalle.app) (🗂️) - Solve your choice of eight different daily puzzle games (mostly World games!)
 - [City Guesser](https://virtualvacation.us/guess) - Guess the city based on footage from a street view video
+- 🆕 [CityMaxxer](https://greatest.games/g/citymaxxer) - Drop a pin on five real places a day (landmark, neighborhood, cross streets, restaurant, transit stop) on an unlabeled map of one of 10 US cities, scored on distance
 - [Chartle](https://chartle.cc) (⭐) - Guess the country based on the mystery country's chart trajectory compared to other countries
 - [Globle](https://globle-game.com) - Guess the country on a globe with hints based on proximity (hot or cold)
 - [Juxtastat](https://urbanstats.org/quiz.html) - Choose between two locations for meeting a specific urban statistic
