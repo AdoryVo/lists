@@ -120,6 +120,7 @@ Add an [issue on GitHub](https://github.com/AdoryVo/lists/issues) or email busin
 ## ❓ Trivia & General Knowledge 🆕
 - [catfishing](https://catfishing.net/game/today) - Guess the Wikipedia article from its categories
 - 🆕 [Check Please](https://www.golunchlady.com/receipts) - Guess the NYC restaurant from a receipt.
+- 🆕 [Chrillion](https://chrillion.com/) (♾️, 🤝) - Daily inverse-rarity Bible trivia across 96 Scripture topics — rarer valid answers score higher, with unlimited mode and 1v1 friend duels
 - [Daily Dozen Trivia](https://dailydozentrivia.com) - Answer trivia about 9 different topics
 - [Daily Orbs](https://dailyorbs.com) (⭐) - Complete your choice of handcrafted daily trivia puzzles to get enough points to win for the day!
 - [Disorderly](https://playdisorderly.com) - Sort random items from a specific category
