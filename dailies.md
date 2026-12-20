@@ -97,6 +97,7 @@ Add an [issue on GitHub](https://github.com/AdoryVo/lists/issues) or email busin
 - 🆕 [Afterglow](https://greatest.games/g/afterglow) - Recall five colors shown one at a time, then rebuild each from memory with hue, saturation, and brightness sliders, scored on color-difference math
 - 🆕 [Angler](https://greatest.games/g/angler) - Guess the day's angle in four tries, guided by higher/lower hints and a hot-cold closeness tier
 - 🆕 [Chroma](https://greatest.games/g/chroma) - Match the daily target color in six guesses by mixing three palette shades, graded on real color-difference math
+- 🆕 [ColorMatching.io](https://colormatching.io) (♾️,🤝) - Mix 9 real oil paints with a palette knife using 38-band Kubelka-Munk physical pigment optics (yellow + blue = true green), scored with CIEDE2000 across Daily 5, 540+ Endless swatches, and 1v1 friend duels.
 - [Daily](https://playdaily.org) (⚠️,🗂️) - Complete the daily rotating puzzle game to compete with others on a global leaderboard
 - [Daily chess puzzle](https://www.chess.com/daily-chess-puzzle) by Chess.com - Find the best moves in a daily chess position
 	- (♾️) Playable up to a week in the past (unlimited with subscription)
