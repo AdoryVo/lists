@@ -107,6 +107,7 @@ Add an [issue on GitHub](https://github.com/AdoryVo/lists/issues) or email busin
 - 🆕 [Gauntle](https://gauntle.com) (🗂️) - A daily back-to-back gauntlet of 11 puzzle games with one overall timer.
 - [Loopy](https://loopy.wtf) (⭐) - Solve the daily path-drawing puzzle by drawing a closed loop that bends at the numbered spaces
 - [Lost Art Games](https://www.lostartgames.com) (🗂️) - Solve a selection of daily puzzle games (quotes, words, and numbers)
+- [Puzzle Fern](https://puzzlefern.com) (🗂️) - 24 deterministic browser logic, number, and word puzzles including Nonogram, Hashi, Suguru, Nurikabe, and Slitherlink, with a line-logic solver
 - [Sections](https://www.sectionspuzzle.com/welcome/adoryvo) (⭐) - Fill a grid divided into sections. Each section must contain numbers 1 through its length with no repeats. A fresh alternative to Sudoku with a unique twist.
 - [Seedle](https://seedle.io) (⭐) - Place crops on a grid to optimize your grid score based off of plant, tile, and other effects!
 - 🆕 [Shrooms](https://greatest.games/g/shrooms) - Forage two mushrooms in every row, column, and colored region with none touching, across three timed daily sizes from 8x8 to 12x12
@@ -193,10 +194,12 @@ Add an [issue on GitHub](https://github.com/AdoryVo/lists/issues) or email busin
 - 🆕 [ClueTube](https://thecluetube.com) (⭐) - Guess the YouTube video based on its comments
 - [Compoundle](https://compoundle.com) - Guess whether to invest, short, or pass on an stock based on the stock company's historical data
 - 🆕 [Gemdle](https://www.gemdle.com) (♾️) – Daily crystal, rock & gemstone guessing game using real specimen photos — plus unlimited quiz, guided identifier, and a 250+ stone A–Z guide.
+- [Guess The Animal](https://guesstheanimalgame.com) (♾️) - Daily animal taxonomy and wildlife sound guessing game across 365 real species with Linnaean clade clues, photos, and field recordings
 - 🆕 [Huedle](https://www.huedle.uk) - Huedle is a color gradient puzzle game - with a fresh board every day. Rearrange the tiles to form a perfect gradient across the grid. Your goal is to complete the grid in the least moves and fastest time. Easy to pick up, hard to put down.
 - 🆕 [Huekle](https://huekle.com) (color), [Hearkle](https://hearkle.com) (pitch) & [Chronkle](https://chronkle.com) (tempo) (🗂️) — daily perception games
 - 🆕 [MinCalc](https://mincalc.com) (🗂️) - Calm daily puzzles with animal themes
 - 🆕 [NeuroSprint](https://playneurosprint.vercel.app) - A daily brain benchmark: 3 micro-tests (reaction time, number flash, sequence recall) in ~2 minutes. Everyone worldwide gets the same seeded challenge each UTC day,
+- [Play Size Comparison](https://playsizecomparison.com) (♾️) - Daily 5 visual scale estimation game and 1:1 3D comparator across 269 objects, dinosaurs, landmarks, planets, and equal-area countries
 - 🆕 [Stoop](https://stoop.games) (🗂️) - tiny games, every day
 - [The Daily Hue](https://thedailyhue.com) (⭐) - Guess the color from the famous artwork by adjusting and matching HSL sliders
 - 🆕 [TubeCount](https://tubecount.com) (⭐) - Guess how many views a real YouTube video got from its thumbnail
