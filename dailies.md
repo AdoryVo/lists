@@ -83,6 +83,7 @@ Add an [issue on GitHub](https://github.com/AdoryVo/lists/issues) or email busin
 
 ## 🏅 Sports
 - 🆕 [Footle](https://balliq.app/footle) - Daily football take on Wordle - six guesses to name a mystery footballer, with hints on nationality, position, age, club and shirt number, and a new player every day. Free, plays in the browser, no signup.
+- 🆕 [Goalillion](https://goalillion.com) (♾️,🤝) - Daily soccer and football rare-answer trivia (Soccer Krillion / Football Krillion style): answer 7 timed prompts in 25 seconds where rarer valid picks score up to 100 points, with unlimited practice, archive, 1v1 friend duels, and 5 languages.
 - [Hertl](https://www.hertl.app) - Guess the NHL player based on clues
 - [Scorewit](https://www.scorewit.com) (🗂️) - Daily World Cup soccer trivia — six sourced questions a day
 	- [Scorewit Cricket](https://cricket.scorewit.com) - Daily Cricket World Cup trivia (ODI + T20)
