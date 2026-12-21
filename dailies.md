@@ -120,6 +120,7 @@ Add an [issue on GitHub](https://github.com/AdoryVo/lists/issues) or email busin
 ## ❓ Trivia & General Knowledge 🆕
 - [catfishing](https://catfishing.net/game/today) - Guess the Wikipedia article from its categories
 - 🆕 [Check Please](https://www.golunchlady.com/receipts) - Guess the NYC restaurant from a receipt.
+- 🆕 [Daily360.io](https://daily360.io/) (🤝,♾️) - Blind-wager daily trivia: lock single-use 10–80 point chips across 8 typed rounds (360 max) on a 30-second clock, with 1,600 original clues, Unlimited mode, a 200-day archive, 20 topic practice channels, Optimal Wager Diff review, and zero-login 1v1 friend duels.
 - [Daily Dozen Trivia](https://dailydozentrivia.com) - Answer trivia about 9 different topics
 - [Daily Orbs](https://dailyorbs.com) (⭐) - Complete your choice of handcrafted daily trivia puzzles to get enough points to win for the day!
 - [Disorderly](https://playdisorderly.com) - Sort random items from a specific category
