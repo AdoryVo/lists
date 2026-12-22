@@ -41,6 +41,7 @@ Add an [issue on GitHub](https://github.com/AdoryVo/lists/issues) or email busin
 - [Pokédle](https://pokedle.net) - Guess Pokémon based on a variety of criteria (like LoLdle!)
 - [Pokémon Cries](https://pokemoncries.com) - Guess the Pokémon based on its cry via multiple choice
 - [Rankdle](https://rankdle.com) - Guess the rank of players from different games based on their plays
+- 🆕 [Rivallion](https://www.rivallion.com) (♾️) - Name a _Marvel Rivals_ hero, costume, ability or map for each of seven daily prompts; the rarer your correct answer, the more points
 - [Smashdle](https://smashdle.net) - Guess the Smash character based on a variety of criteria
 - [Squirdle](https://squirdle.fireblend.com/daily.html) (♾️) - Guess the Pokémon based on a variety of traits
 - [Who's That Pokémon?](https://gearoid.me/pokemon) (🔀) - Guess the Pokémon based on its silhouette
