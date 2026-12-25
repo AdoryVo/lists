@@ -173,6 +173,7 @@ Add an [issue on GitHub](https://github.com/AdoryVo/lists/issues) or email busin
 - [Chartle](https://chartle.cc) (⭐) - Guess the country based on the mystery country's chart trajectory compared to other countries
 - [Globle](https://globle-game.com) - Guess the country on a globe with hints based on proximity (hot or cold)
 - [Juxtastat](https://urbanstats.org/quiz.html) - Choose between two locations for meeting a specific urban statistic
+- [Smartest Country Games](https://smartestcountrygames.com/daily-challenge) (♾️) - Play a daily 5-question world trivia duel across 196 countries covering flags, capitals, geography, and science, plus unlimited 1v1 country battles
 - 🆕 [Statedoku](https://statedoku.com) (🔀) - Fill a 3×3 grid with US states matching both a row clue and a column clue (e.g. "borders Canada" × "no income tax")
 - 🆕 [TerraDex](https://terradex.mercilessstudio.com) (🗂️) - Solve the daily expedition of geography puzzles - country borders, real terrain, clocks, daylight and more (twelve games, five per day)
 - [TimeGuessr](https://timeguessr.com) (♾️) - Guess the time and location pictures are taken in
