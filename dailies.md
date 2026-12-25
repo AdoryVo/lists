@@ -58,6 +58,7 @@ Add an [issue on GitHub](https://github.com/AdoryVo/lists/issues) or email busin
 - [Movie to Movie](https://movietomovie.com) - Find a path between two movies by connecting them via actors and actresses who appeared together
 - [Mr. Troove](https://www.mrtroove.com/en) (⭐) - Spot and guess the 10 movie references in the daily illustration!
 - 🆕 [Plot-Hole](https://plot-hole.com) - Guess the daily movie from 5 clues that go from vague to obvious; guess early to score higher
+- [RandomMovie Daily Quiz](https://randommovie.app/daily) - Guess the daily movie in 6 progressive clues (genre, decade, tagline, director, and cast) resetting at 00:00 UTC
 - 🆕 [TV Addict](https://tv-addict.com) - Guess the daily TV show from 5 clues that go from vague to obvious
 
 ## 🎵 Music
