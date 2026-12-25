@@ -147,6 +147,7 @@ Add an [issue on GitHub](https://github.com/AdoryVo/lists/issues) or email busin
 - [Jumble](https://greatest.games/g/jumble) - Swap tiles in a 5x5 waffle grid to solve six interlocking five-letter words in 15 swaps or fewer
 - [Matter](https://thelemma.co/matter) (⭐) - Form nouns from a daily pool of 50 letters that would physically overpower the 3 daily target nouns
 - [Minute Cryptic](https://www.minutecryptic.com) - Solve the word riddle by looking for hidden meanings in words
+- [Otterhop — The Daily Skip](https://otterhopgame.com) (♾️) - Independent free daily word-skipping trivia game (unrelated to otterhop.io): type the longest valid answer in 7 timed rounds to skip your stone farther across the river, with forgiving fuzzy spelling and Unlimited Practice across 5 topic packs
 - [Pixletters](https://pixletters.com) - Guess the word by the matching letter pixels in your guesses
 - [Quartiles](https://quartileswordgame.com) - Combine letter segments to make as many words as possible
 - [Quordle](https://www.merriam-webster.com/games/quordle) by Merriam-Webster - Guess four words at a time based on correct letters
